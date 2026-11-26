@@ -6027,6 +6027,7 @@ com.newbee.ble_tool.config.T800Config:
 com.newbee.ble_tool.type.HudDevice:
     private void <init>(java.lang.String,int,java.lang.String,int,com.newbee.ble_tool.type.HudDeviceSendDataType)
     public static com.newbee.ble_tool.type.HudDevice getBleDeviceType(com.nrmyw.ble_event_lib.bean.BleDeviceBean)
+    public static java.util.List getBleDeviceTypeList()
     public com.newbee.ble_tool.type.HudDeviceSendDataType getSendDataType()
 com.newbee.ble_tool.util.HudBleByteUtil:
     public void <init>()
@@ -6043,6 +6044,11 @@ com.newbee.ble_tool.util.HudConfig:
     public static final java.lang.String serviceID
     public static final java.lang.String writeID
     public void <init>()
+com.newbee.ble_tool.util.HudDeviceUseUtil:
+    public void <init>()
+    public static java.util.List getAllList()
+    public static java.util.List getH5000List()
+    public static java.util.List getT850List()
 com.newbee.ble_tool.util.HudImageShowType:
     public byte getType()
 com.newbee.ble_tool.util.HudImageType:

@@ -10,7 +10,8 @@ import java.util.List;
 public enum HudDevice {
     T800("T800","data", HudDeviceSendDataType.T800),
 
-    T800_1("T800","DATA",HudDeviceSendDataType.T800),
+    HUYNEW_AR_DEBUG("T800","DATA",HudDeviceSendDataType.T800),
+    HUYNEW_AR("HUYNEW","DATA",HudDeviceSendDataType.T800),
 
     T3000("T3000","DATA", HudDeviceSendDataType.T800),
     T3000_1("T3000","data", HudDeviceSendDataType.T800),
@@ -22,7 +23,11 @@ public enum HudDevice {
     T700_1("HUD-","T700-DATA",HudDeviceSendDataType.T700),
     T700_2("hud-","T700-data",HudDeviceSendDataType.T700),
 
-    H5000("H5000","DATA","700666",0x0643,HudDeviceSendDataType.T850),
+    T850("T850","DATA","700666",0x0645,HudDeviceSendDataType.T850),
+    T850_1("HUD-","T850-DATA",HudDeviceSendDataType.T850),
+    T850_2("hud-","T850-data",HudDeviceSendDataType.T850),
+
+    H5000("H5000","DATA","700666",0x0644,HudDeviceSendDataType.T850),
     H5000_1("HUD-","H5000-DATA",HudDeviceSendDataType.T850),
     H5000_2("hud-","H5000-data",HudDeviceSendDataType.T850),
 
@@ -30,9 +35,7 @@ public enum HudDevice {
     T900_1("HUD-","T900-DATA",HudDeviceSendDataType.T850),
     T900_2("hud-","T900-data",HudDeviceSendDataType.T850),
 
-    T850("T850","DATA","700666",0x0643,HudDeviceSendDataType.T850),
-    T850_1("HUD-","T850-DATA",HudDeviceSendDataType.T850),
-    T850_2("hud-","T850-data",HudDeviceSendDataType.T850),
+
 
 
     HUD_T("HUD-","DATA",HudDeviceSendDataType.T850),

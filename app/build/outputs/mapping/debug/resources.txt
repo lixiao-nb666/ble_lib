@@ -94,11 +94,11 @@ roadName
 isTagEnabled
 ISOLATED_STABLE_IDS
 L_RF_Y_L
-T800_1
 ACTION_SET_PROGRESS
 5610
 5611
 ACTION_SCROLL_FORWARD
+HUYNEW_AR_DEBUG
 ALLOW
 QUERY_BRIGHTNESS
 gps
@@ -143,6 +143,7 @@ L_N
 SRC_OVER
 SEND_ERR
 write
+HUYNEW_AR
 /DCIM/cpu1_850_1204.bin
 RF_N
 SENDING_DATA
@@ -276,7 +277,6 @@ performStopActivity
 L_T_Y_L
 AppCompatDelegate
 L_T_Y_T
-ble_code_check:connect_mold:old_device
 view
 F_N
 NewApi
@@ -284,6 +284,7 @@ ViewCompat
 androidx.recyclerview.widget.Recycler...
 androidx.view.accessibility.Accessibi...
 REPLACE
+HUYNEW
 suggest_intent_query
 F_Y
 search_suggest_query
@@ -537,7 +538,6 @@ free_form
 androidx.view.accessibility.Accessibi...
 COLOR
 androidx.transition.FragmentTransitio...
-ble_code_check:connect_mold:new_device
 LF_T_Y_LF
 android.speech.extra.MAX_RESULTS
 SEND_FILE_ERR_ISRUN

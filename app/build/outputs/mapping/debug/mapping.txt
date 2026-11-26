@@ -3,8 +3,8 @@
 # min_api: 24
 # common_typos_disable
 # {"id":"com.android.tools.r8.mapping","version":"2.0"}
-# pg_map_id: 44183b2
-# pg_map_hash: SHA-256 44183b25228da4163b4bae34939a2406d2721443cc5b258d18150845ac0719fc
+# pg_map_id: d2f0e05
+# pg_map_hash: SHA-256 d2f0e051426de1e7479e92bff9a6a70a7ab11ed4643fb41275a30aef322f28b4
 android.app.AppComponentFactory -> android.app.AppComponentFactory:
 # {"id":"com.android.tools.r8.synthesized"}
     void <clinit>() -> <clinit>
@@ -7267,20 +7267,20 @@ com.newbee.ble_lib.config.BleManagerConfig$1 -> com.newbee.ble_lib.config.BleMan
 com.newbee.ble_lib.manager.child.BleConnectManager -> com.newbee.ble_lib.manager.child.BleConnectManager:
     41:201:void <init>() -> <init>
     177:180:boolean bleIsOpen() -> bleIsOpen
-    339:342:void checkAndToConnectOldDevice() -> checkAndToConnectOldDevice
+    342:345:void checkAndToConnectOldDevice() -> checkAndToConnectOldDevice
     95:107:boolean checkCanScan() -> checkCanScan
     111:127:boolean checkDeviceIsConnected() -> checkDeviceIsConnected
     56:57:void clear() -> clear
     74:90:void close() -> close
-    364:380:boolean connect(java.lang.String,boolean) -> connect
-    387:389:void disconnect() -> disconnect
+    367:400:boolean connect(java.lang.String,boolean) -> connect
+    407:409:void disconnect() -> disconnect
     44:51:com.newbee.ble_lib.manager.child.BleConnectManager getInstance() -> getInstance
     138:173:void havePermissionInitBle(android.content.Context,android.content.pm.PackageManager) -> havePermissionInitBle
     60:71:void initData() -> initData
     186:190:void openBluetooth() -> openBluetooth
-    245:327:void startSearchBLE() -> startSearchBLE
-    330:335:void stopScan() -> stopScan
-    350:358:void tryToConnectOldDevice() -> tryToConnectOldDevice
+    247:330:void startSearchBLE() -> startSearchBLE
+    333:338:void stopScan() -> stopScan
+    353:361:void tryToConnectOldDevice() -> tryToConnectOldDevice
 com.newbee.ble_lib.manager.child.BleConnectManager$1 -> com.newbee.ble_lib.manager.child.BleConnectManager$1:
     201:201:void <init>(com.newbee.ble_lib.manager.child.BleConnectManager) -> <init>
     209:211:void onBatchScanResults(java.util.List) -> onBatchScanResults
@@ -7307,12 +7307,12 @@ com.newbee.ble_lib.manager.child.BlueToothGattManager -> com.newbee.ble_lib.mana
     289:290:void checkIsDisConnecting() -> checkIsDisConnecting
     269:279:void clearData() -> clearData
     282:286:void close() -> close
-    445:451:void disconnect() -> disconnect
+    444:450:void disconnect() -> disconnect
     255:262:com.newbee.ble_lib.manager.child.BlueToothGattManager getInstance() -> getInstance
-    303:342:void initGatt(android.bluetooth.BluetoothDevice,android.content.Context,boolean) -> initGatt
+    303:341:void initGatt(android.bluetooth.BluetoothDevice,android.content.Context,boolean) -> initGatt
     294:298:boolean isConnecting() -> isConnecting
-    402:437:com.newbee.ble_lib.manager.child.BlueToothGattManager$SEND_CMD_STATU queSendCmd(byte[]) -> queSendCmd
-    352:373:boolean setCharacteristicNotification1(android.bluetooth.BluetoothGattCharacteristic,boolean) -> setCharacteristicNotification1
+    401:436:com.newbee.ble_lib.manager.child.BlueToothGattManager$SEND_CMD_STATU queSendCmd(byte[]) -> queSendCmd
+    351:372:boolean setCharacteristicNotification1(android.bluetooth.BluetoothGattCharacteristic,boolean) -> setCharacteristicNotification1
     39:44:void setSendTimePriorityIsHigh() -> setSendTimePriorityIsHigh
 com.newbee.ble_lib.manager.child.BlueToothGattManager$1 -> com.newbee.ble_lib.manager.child.BlueToothGattManager$1:
     46:46:void <init>(com.newbee.ble_lib.manager.child.BlueToothGattManager) -> <init>
@@ -7327,11 +7327,11 @@ com.newbee.ble_lib.manager.child.BlueToothGattManager$1 -> com.newbee.ble_lib.ma
     69:84:void onMtuChanged(android.bluetooth.BluetoothGatt,int,int) -> onMtuChanged
     120:133:void onServicesDiscovered(android.bluetooth.BluetoothGatt,int) -> onServicesDiscovered
 com.newbee.ble_lib.manager.child.BlueToothGattManager$SEND_CMD_STATU -> com.newbee.ble_lib.manager.child.BlueToothGattManager$SEND_CMD_STATU:
-    453:453:com.newbee.ble_lib.manager.child.BlueToothGattManager$SEND_CMD_STATU[] $values() -> $values
-    453:456:void <clinit>() -> <clinit>
-    453:453:void <init>(java.lang.String,int) -> <init>
-    453:453:com.newbee.ble_lib.manager.child.BlueToothGattManager$SEND_CMD_STATU valueOf(java.lang.String) -> valueOf
-    453:453:com.newbee.ble_lib.manager.child.BlueToothGattManager$SEND_CMD_STATU[] values() -> values
+    452:452:com.newbee.ble_lib.manager.child.BlueToothGattManager$SEND_CMD_STATU[] $values() -> $values
+    452:455:void <clinit>() -> <clinit>
+    452:452:void <init>(java.lang.String,int) -> <init>
+    452:452:com.newbee.ble_lib.manager.child.BlueToothGattManager$SEND_CMD_STATU valueOf(java.lang.String) -> valueOf
+    452:452:com.newbee.ble_lib.manager.child.BlueToothGattManager$SEND_CMD_STATU[] values() -> values
 com.newbee.ble_lib.manager.child.BlueToothSendStatuManager -> com.newbee.ble_lib.manager.child.BlueToothSendStatuManager:
     19:37:void <init>() -> <init>
     206:224:void checkReturnToSend() -> checkReturnToSend
@@ -7731,11 +7731,11 @@ com.newbee.ble_tool.activity.MainActivity$4 -> com.newbee.ble_tool.activity.Main
 com.newbee.ble_tool.activity.MainActivity$5 -> com.newbee.ble_tool.activity.MainActivity$5:
     207:207:void <clinit>() -> <clinit>
 com.newbee.ble_tool.app.MyApp -> com.newbee.ble_tool.app.MyApp:
-    25:25:void <init>() -> <init>
-    55:56:void close() -> close
-    29:46:void init() -> init
-    51:51:void needClear(java.lang.String) -> needClear
-    59:82:void startTo() -> startTo
+    26:26:void <init>() -> <init>
+    56:57:void close() -> close
+    30:47:void init() -> init
+    52:52:void needClear(java.lang.String) -> needClear
+    60:83:void startTo() -> startTo
 com.newbee.ble_tool.app.MyApp$$ExternalSyntheticApiModelOutline0 -> com.newbee.ble_tool.app.MyApp$$ExternalSyntheticApiModelOutline0:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}
@@ -7750,11 +7750,10 @@ com.newbee.ble_tool.config.T800Config -> com.newbee.ble_tool.config.T800Config:
     11:18:void <clinit>() -> <clinit>
 com.newbee.ble_tool.type.HudDevice -> com.newbee.ble_tool.type.HudDevice:
     10:10:com.newbee.ble_tool.type.HudDevice[] $values() -> $values
-    10:39:void <clinit>() -> <clinit>
-    47:51:void <init>(java.lang.String,int,java.lang.String,java.lang.String,com.newbee.ble_tool.type.HudDeviceSendDataType) -> <init>
-    59:65:void <init>(java.lang.String,int,java.lang.String,java.lang.String,java.lang.String,int,com.newbee.ble_tool.type.HudDeviceSendDataType) -> <init>
-    68:75:com.nrmyw.ble_event_lib.bean.BleDeviceBean getBleDevice() -> getBleDevice
-    85:89:java.util.List getBleDeviceTypeList() -> getBleDeviceTypeList
+    10:42:void <clinit>() -> <clinit>
+    50:54:void <init>(java.lang.String,int,java.lang.String,java.lang.String,com.newbee.ble_tool.type.HudDeviceSendDataType) -> <init>
+    62:68:void <init>(java.lang.String,int,java.lang.String,java.lang.String,java.lang.String,int,com.newbee.ble_tool.type.HudDeviceSendDataType) -> <init>
+    71:78:com.nrmyw.ble_event_lib.bean.BleDeviceBean getBleDevice() -> getBleDevice
     10:10:com.newbee.ble_tool.type.HudDevice valueOf(java.lang.String) -> valueOf
     10:10:com.newbee.ble_tool.type.HudDevice[] values() -> values
 com.newbee.ble_tool.type.HudDeviceSendDataType -> com.newbee.ble_tool.type.HudDeviceSendDataType:
@@ -7781,6 +7780,8 @@ com.newbee.ble_tool.util.HudCmdType -> com.newbee.ble_tool.util.HudCmdType:
     6:6:com.newbee.ble_tool.util.HudCmdType[] values() -> values
 com.newbee.ble_tool.util.HudConfig -> com.newbee.ble_tool.util.HudConfig:
     14:17:void <clinit>() -> <clinit>
+com.newbee.ble_tool.util.HudDeviceUseUtil -> com.newbee.ble_tool.util.HudDeviceUseUtil:
+    34:41:java.util.List getT850AndH5000List() -> getT850AndH5000List
 com.newbee.ble_tool.util.HudImageShowType -> com.newbee.ble_tool.util.HudImageShowType:
     3:3:com.newbee.ble_tool.util.HudImageShowType[] $values() -> $values
     3:6:void <clinit>() -> <clinit>

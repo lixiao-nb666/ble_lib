@@ -229,6 +229,8 @@ public class BleConnectManager {
 //    long lastSearchBleTime;
 //    private boolean nowUseListenScanData;
     private int countCannotScandataNumb;
+    private boolean isFristConnect;
+    private String lastConnectAdress;
     public void startSearchBLE(){
 
 //        if(null==bluetoothAdapter){
@@ -245,6 +247,7 @@ public class BleConnectManager {
         if(null==bluetoothLeScanner){
             return;
         }
+        isFristConnect=false;
 
         ScanSettings settings=null;
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
@@ -374,7 +377,24 @@ public class BleConnectManager {
             BleConnectStatuUtil.getInstance().setConnectErr("Device not found");
             return false;
         }
-        BlueToothGattManager.getInstance().initGatt(device,context,isScanData);
+        if(!isFristConnect&&!TextUtils.isEmpty(lastConnectAdress)){
+            isFristConnect=true;
+            lastConnectAdress=address;
+            BlueToothGattManager.getInstance().initGatt(device,context,isScanData);
+        }else {
+            if(address.equals(lastConnectAdress)){
+                //如果是一样的地址，可以不用连接了
+
+            }else {
+                isFristConnect=true;
+                lastConnectAdress=address;
+                BlueToothGattManager.getInstance().initGatt(device,context,isScanData);
+            }
+
+        }
+
+
+
 //        LG.e("Trying to create a new connection:"+address);
 
         return true;

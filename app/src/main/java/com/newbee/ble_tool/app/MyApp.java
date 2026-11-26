@@ -14,6 +14,7 @@ import com.newbee.ble_tool.R;
 import com.newbee.ble_tool.config.T800Config;
 
 import com.newbee.ble_tool.type.HudDevice;
+import com.newbee.ble_tool.util.HudDeviceUseUtil;
 import com.newbee.bulid_lib.mybase.appliction.BaseApplication;
 import com.newbee.bulid_lib.mybase.share.MyShare;
 import com.newbee.gson_lib.gson.MyGson;
@@ -26,7 +27,7 @@ public class MyApp extends BaseApplication {
     public static final String bleDeviceShareStr="bleDeviceShareStr";
     @Override
     protected void init() {
-        NewBeeBleConfig.getInstance().init(T800Config.isAutomatic,T800Config.mtu,T800Config.serviceID,T800Config.writeID,T800Config.noticeID, HudDevice.getBleDeviceTypeList());
+        NewBeeBleConfig.getInstance().init(T800Config.isAutomatic,T800Config.mtu,T800Config.serviceID,T800Config.writeID,T800Config.noticeID, HudDeviceUseUtil.getT850AndH5000List());
         NewBeeBleConfig.getInstance().setDisconnectAutoConnect(true);
         NewBeeBleManager.getInstance().init(getBaseContext());
 

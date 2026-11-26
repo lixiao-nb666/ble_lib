@@ -331,11 +331,10 @@ public class BlueToothGattManager {
 
         }
         if(isScanData){
-
-            Log.i("ble_code_check","ble_code_check:connect_mold:new_device");
+            Log.i("ble_code_check","ble_code_check:connect_mold:new_device-"+device.getAddress());
             bluetoothGatt.requestConnectionPriority(BluetoothGatt.CONNECTION_PRIORITY_HIGH);
         }else {
-            Log.i("ble_code_check","ble_code_check:connect_mold:old_device");
+            Log.i("ble_code_check","ble_code_check:connect_mold:old_device-"+device.getAddress());
             bluetoothGatt.requestConnectionPriority(BluetoothGatt.CONNECTION_PRIORITY_LOW_POWER);
         }
 
