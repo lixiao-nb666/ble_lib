@@ -248,7 +248,7 @@ public class BleConnectManager {
             return;
         }
         isFristConnect=false;
-
+        lastConnectAdress="";
         ScanSettings settings=null;
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
             settings = new ScanSettings.Builder()

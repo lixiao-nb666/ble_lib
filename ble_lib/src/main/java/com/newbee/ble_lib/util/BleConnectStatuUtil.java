@@ -122,6 +122,12 @@ public class BleConnectStatuUtil {
 
 
         if(isConnect&&nowUseBleDevice!=null){
+            try {
+                if(nowUseBleDevice.getAdress().equals(bleDevice.getAdress())){
+                     nowUseBleDevice=bleDevice;
+                }
+            }catch (Exception e){
+            }
             return;
         }
         nowUseBleDevice=bleDevice;

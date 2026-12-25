@@ -6,6 +6,7 @@ import android.content.Context;
 import com.newbee.ble_lib.receiver.BleStatuBroadcastReceiverDao;
 import com.newbee.ble_lib.service.BluetoothGattService;
 import com.newbee.ble_lib.service.BluetoothGattServiceDao;
+import com.newbee.ble_lib.share.BleToolShare;
 import com.newbee.ble_lib.util.BleConnectStatuUtil;
 import com.nrmyw.ble_event_lib.bean.BleDeviceBean;
 import com.nrmyw.ble_event_lib.send.BleEventObserver;
@@ -28,15 +29,20 @@ public class NewBeeBleManager {
         }
         return bleManager;
     }
-
+    private BleToolShare bleToolShare;
 
     public void init(Context context){
         BleStatuBroadcastReceiverDao.getInstance().init(context);
         startService(context);
+        bleToolShare=new BleToolShare(context);
     }
 
     public void  setShareBleDevice(BleDeviceBean bleDevice){
-//        BleConnectStatuUtil.getInstance().setShareBleDevice(bleDevice);
+        if(null!=bleToolShare){
+            bleToolShare.putShareBleDevice(bleDevice);
+        }
+        BleConnectStatuUtil.getInstance().setShareBleDevice(bleDevice);
+
     }
 
     public void startService(Context context){
